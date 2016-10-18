@@ -10,7 +10,7 @@ chef.search("node", {q: "name:server1" }, function(err, res){
 </pre>
 **Partial Search : Exemple** 
 <pre>
-chef.partialSearch("node", "chef_environment:prod", { name: ['name'] , 'ipaddress': ['ipaddress'] }, function(err, res){
+chef.partialSearch("node", {q: "role:web"}, { name: ['name'] , 'ipaddress': ['ipaddress'] }, function(err, res){
   if (err){console.log(error);}
   else{console.log(res);}
 });
